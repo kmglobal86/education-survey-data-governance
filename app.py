@@ -274,3 +274,8 @@ st.markdown(
 
 st.markdown("---")
 st.markdown("Developed by [Kawsar Mia](https://kmglobal86.github.io/)")
+st.markdown("---")
+st.markdown("Developed by [Kawsar Mia](https://kmglobal86.github.io/)")
+st.markdown("---")
+st.markdown("Developed by [Kawsar Mia](https://kmglobal86.github.io/)")
+
