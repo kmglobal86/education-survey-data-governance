@@ -264,7 +264,7 @@ else:
 st.markdown(
     """
     <div class="footer-box">
-        Developed by <a href="https://github.com/kmglobal86/kmglobal86.github.io" target="_blank" rel="noopener noreferrer">Kawsar Mia</a> ·
+        Developed by <a href="https://kmglobal86.github.io/" target="_blank" rel="noopener noreferrer">Kawsar Mia</a> ·
         Business Systems Analyst & Full-Stack Software Engineer ·
         <strong>Solvix Tech Labs</strong> (<code>solvixtechlabs.com</code>)
     </div>
@@ -274,8 +274,3 @@ st.markdown(
 
 st.markdown("---")
 st.markdown("Developed by [Kawsar Mia](https://kmglobal86.github.io/)")
-st.markdown("---")
-st.markdown("Developed by [Kawsar Mia](https://kmglobal86.github.io/)")
-st.markdown("---")
-st.markdown("Developed by [Kawsar Mia](https://kmglobal86.github.io/)")
-
