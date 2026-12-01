@@ -271,3 +271,6 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
+
+st.markdown("---")
+st.markdown("Developed by [Kawsar Mia](https://kmglobal86.github.io/)")
